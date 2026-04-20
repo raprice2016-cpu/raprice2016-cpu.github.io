@@ -1,0 +1,47 @@
+/* 1. Background color */
+body {
+    background-color: lightsteelblue;
+    font-family: Georgia, serif;
+}
+
+/* 2. Heading style - font color + font family */
+h1 {
+    color: #2e3132;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+h3 {
+    color: #01141a;
+    font-family: Arial, sans-serif;
+}
+
+/* 3. Paragraph style */
+p {
+    color: #333333;
+    font-family: Georgia, serif;
+}
+
+/* 4. Link style */
+a {
+    color: #3daace;
+}
+
+/* 5. Div styles for positioning */
+.top-nav {
+    background-color: white;
+    padding: 10px;
+    text-align: center;
+}
+
+.main-content {
+    width: 70%;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: white;
+}
+
+.image-section {
+    text-align: center;
+    padding: 20px;
+}
